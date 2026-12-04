@@ -22,7 +22,10 @@ a {
     justify-content: center;
 }
 nav {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(30px, 1fr));
     background-color: #181825;
+    gap: 20px;
     width: 40%;
     color: #a6adc8;
     margin: 20px;
